@@ -2,7 +2,7 @@ import { TodoList } from "@/components/todo-list"
 import { AuroraText } from "@/components/ui/aurora-text"
 
 export default function Page() {
-  const title: any = "Todo"
+  const title: string = "Todo"
 
   return (
     <div className="flex min-h-svh justify-center p-6">
@@ -12,7 +12,7 @@ export default function Page() {
             ✨ <AuroraText>{title}</AuroraText>
           </h1>
           <p className="font-mono text-xs text-muted-foreground">
-            (Press <kbd>d</kbd> to toggle dark mode)
+            눈이 편안해지고 싶다면 <kbd>d</kbd>를 눌러 다크 모드를 켜보세요 🌙
           </p>
         </div>
         <TodoList />
